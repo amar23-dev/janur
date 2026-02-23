@@ -1,0 +1,20 @@
+nama_produk,total_jumlah,total_penjualan,cluster
+Keju,98,3022714,0
+Gula,88,1750633,0
+Sosis,94,2671719,0
+Mie Instan,83,2111416,0
+Detergen,53,1871404,1
+Kopi,44,1548911,1
+Air Mineral,59,1203802,1
+Biskuit,45,1217562,1
+Minyak Goreng,50,1419988,1
+Susu,63,1760771,1
+Telur,47,1081978,1
+Coklat,22,251081,2
+Pasta Gigi,37,723807,2
+Roti,40,940664,2
+Beras,24,592012,2
+Nugget,33,817476,2
+Shampo,29,596470,2
+Sabun,17,299432,2
+Teh,42,645809,2
